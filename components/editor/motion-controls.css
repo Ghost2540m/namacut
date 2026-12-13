@@ -1,0 +1,10 @@
+.editor-motion-controls .editor-motion-keys { max-height:300px; }
+.editor-motion-controls .editor-motion-keys b { font-variant-numeric:tabular-nums; }
+.editor-subject-tracking { display:grid;gap:14px;border-top:1px solid var(--ed-line);padding-top:18px; }
+.editor-subject-tracking h3 { margin:0;font-size:14px; }
+.editor-subject-tracking>.editor-button { justify-self:start; }
+.editor-tracking-canvas { display:block;max-width:100%;width:min(100%,384px);height:auto;border:1px solid var(--ed-line);border-radius:6px;cursor:crosshair;background:var(--ed-bg); }
+.editor-tracking-canvas:focus-visible { outline:2px solid var(--ed-accent);outline-offset:4px; }
+.editor-tracking-canvas[aria-disabled=true] { cursor:wait;opacity:.7; }
+.editor-tracking-draft { display:grid;gap:12px;padding:14px;border:1px solid var(--ed-line);border-radius:8px;background:var(--ed-bg); }
+.editor-tracking-draft>.editor-button { justify-self:start; }

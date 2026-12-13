@@ -1,0 +1,8 @@
+.cloud-projects-current { display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:0 0 18px;padding:13px 15px;border:1px solid var(--pl-line);border-radius:8px;background:#141419; }
+.cloud-projects-current span { color:var(--pl-muted);font-size:12px; }
+.cloud-projects-current strong { font-size:13px;overflow-wrap:anywhere; }
+.cloud-projects-progress { display:flex;align-items:center;gap:14px;flex-wrap:wrap; }
+.cloud-projects-progress>span { flex-basis:100%; }
+.cloud-projects-progress progress { flex:1;min-width:120px;accent-color:var(--pl-accent); }
+.cloud-projects-progress b { font-size:12px; }
+.cloud-projects-progress .editor-button { font-size:12px; }

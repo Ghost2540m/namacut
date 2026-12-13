@@ -1,0 +1,19 @@
+.editor-auto-subtitles { padding:20px 24px;border-top:1px solid var(--ed-line);background:var(--ed-panel); }
+.editor-auto-subtitles>summary { cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700; }
+.editor-auto-subtitles>summary::before { content:"▸";color:var(--ed-accent); }.editor-auto-subtitles[open]>summary::before { content:"▾"; }
+.editor-auto-content { display:grid;gap:15px;padding-top:10px; }
+.editor-auto-content p { margin:0;color:var(--ed-muted);font-size:12px;line-height:1.9;max-width:105ch; }
+.editor-auto-settings { display:grid;grid-template-columns:minmax(220px,2fr) 1fr 1fr 1fr;gap:15px; }
+.editor-auto-settings label { display:grid;gap:8px;min-width:0;color:var(--ed-muted);font-size:12px; }
+.editor-auto-settings input,.editor-auto-settings select { width:100%;min-width:0;min-height:44px;padding:9px 10px;background:var(--ed-bg);color:var(--ed-text);border:1px solid #686071;border-radius:6px; }
+.editor-auto-actions { display:flex;gap:10px;flex-wrap:wrap; }
+.editor-auto-progress { display:flex;align-items:center;gap:15px;min-height:44px;font-size:12px; }
+.editor-auto-progress progress { accent-color:var(--ed-accent);max-width:350px;flex:1; }
+.editor-auto-content .editor-auto-error { color:#ffb9be; }
+.editor-auto-draft { display:grid;gap:14px;padding:16px;border:1px solid var(--ed-line);border-radius:8px;background:var(--ed-bg); }
+.editor-auto-draft h3 { margin:0;font-size:13px; }
+.editor-auto-draft ol { margin:0;padding-inline-start:24px;max-height:320px;overflow:auto; }
+.editor-auto-draft li { padding:10px 4px;border-bottom:1px solid var(--ed-line);font-size:12px;line-height:1.9; }
+.editor-auto-draft time { display:inline-block;color:var(--ed-accent);margin-inline-end:16px; }
+.editor-auto-subtitles :is(summary,button,input,select):focus-visible { outline:2px solid var(--ed-accent);outline-offset:3px; }
+@media(max-width:1050px) { .editor-auto-settings { grid-template-columns:repeat(2,minmax(0,1fr)); }.editor-auto-settings>label:first-child { grid-column:1/-1; }.editor-auto-progress { flex-wrap:wrap; } }

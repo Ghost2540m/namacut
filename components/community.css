@@ -1,0 +1,43 @@
+.community-section-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+.community-section-head a { color: #60458f; font-size: 12px; text-decoration: underline; text-underline-offset: 4px; }
+.profile-projects.my-stories { margin-top: 32px; padding: 22px; }
+.my-stories h3 { font-size: 16px; }
+.my-stories > p { margin-block: 12px; font-size: 13px; color: #5e5668; }
+.my-story { padding-block: 20px; border-top: 1px solid #dcd5e5; overflow-wrap: anywhere; }
+.my-story h4 { margin: 0 0 8px; font-size: 16px; line-height: 1.7; }
+.my-story p.my-story-excerpt { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; color: #62596b; font-size: 13px; white-space: pre-wrap; }
+.story-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 12px; }
+.story-date { margin-inline-end: auto; color: #6b6175; font-size: 12px; }
+.community-action { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 14px; border: 1px solid #d7cce4; border-radius: 8px; background: #f9f6fc; color: #5c437f; font: inherit; font-size: 13px; cursor: pointer; }
+.community-action:hover { background: #ede5f7; }
+.community-action:disabled { opacity: .55; cursor: wait; }
+.community-action-danger { color: #963c4c; border-color: #e4c7cd; background: #fff7f8; }
+.community-action-danger:hover { background: #fbe4e8; }
+.community-action:focus-visible,.journal-content button:focus-visible,.my-stories button:focus-visible,.my-stories a:focus-visible { outline: 3px solid #9e7bcb; outline-offset: 3px; }
+.story-edit-form { margin-block: 4px; }
+.story-edit-form .form-field label { font-size: 13px; }
+.story-edit-form .form-field input,.story-edit-form .form-field textarea,.story-edit-form .form-field select { font-size: 14px; }
+.journal-status { margin-block: 18px; }
+.journal-load-more { display: flex; justify-content: center; margin-top: 14px; }
+.journal-content .vote-column button { width: 40px; height: 40px; }
+.journal-content .vote-column button[aria-pressed="true"] { color: #4e2d7c; background: #e3d5f5; }
+.journal-content .vote-column button:disabled { cursor: default; opacity: .45; }
+.journal-content .feed-post { scroll-margin-top: 100px; }
+.journal-content .post-copy { min-width: 0; overflow-wrap: anywhere; }
+.journal-content .post-copy > p { white-space: pre-wrap; font-size: 12px; color: #675f70; }
+.journal-content .post-meta { color: #6e6677; font-size: 11px; }
+.journal-content .post-category { color: #6d4c9b; font-size: 11px; }
+.journal-content .post-detail { font-size: 12px; }
+.journal-content .post-detail summary { width: fit-content; color: #62438f; cursor: pointer; padding-block: 9px; }
+.journal-content .post-detail p { display: block; overflow: visible; -webkit-line-clamp: unset; margin-block: 8px 14px; color: #51495c; font-size: 13px; white-space: pre-wrap; }
+.journal-content .topic-tab { min-height: 44px; }
+.journal-content .sidebar-panel p,.journal-content .community-rules li { font-size: 12px; color: #655d6d; }
+.community-publish-dialog { position: fixed; inset: 0; margin: auto; color: #28232e; }
+.community-publish-dialog::backdrop { background: rgba(17,15,21,.63); backdrop-filter: blur(7px); }
+.community-publish-dialog .form-field label { font-size: 12px; }
+.community-publish-dialog .form-field input,.community-publish-dialog .form-field textarea,.community-publish-dialog .form-field select { font-size: 14px; }
+.community-publish-dialog .dialog-close { flex-shrink: 0; width: 44px; height: 44px; }
+.community-publish-dialog .dialog-head p { font-size: 12px; line-height: 1.8; }
+.community-publish-dialog .form-fields fieldset { display: flex; flex-direction: column; gap: 15px; padding: 0; margin: 0; border: 0; }
+@media (max-width: 760px) { .profile-projects.my-stories { padding: 16px; margin-inline: -4px; }.journal-content .feed-post { grid-template-columns: 38px minmax(0,1fr) 72px; }.journal-content .post-cover { width: 72px; height: 85px; }.journal-content .feed-post h2 { font-size: 15px; } }
+@media (max-width: 420px) { .journal-content .feed-post { grid-template-columns: 36px minmax(0,1fr); }.journal-content .post-cover { display: none; }.story-date { width: 100%; } }

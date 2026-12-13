@@ -1,0 +1,38 @@
+.project-library { --pl-bg:var(--ed-panel,#19191f);--pl-line:var(--ed-line,#34343f);--pl-muted:var(--ed-muted,#b6b2c3);--pl-text:var(--ed-text,#f3f0f8);--pl-accent:var(--ed-accent,#c0a9fa);width:min(900px,calc(100vw - 40px));max-height:calc(100dvh - 64px);padding:0;border:1px solid #5b4d6e;border-radius:16px;color:var(--pl-text);background:var(--pl-bg);box-shadow:0 24px 90px #0009;overflow:auto;font:inherit; }
+.project-library::backdrop { background:#08060fc9;backdrop-filter:blur(4px); }
+.project-library-inner { padding:26px; }
+.project-library-header { display:flex;align-items:center;justify-content:space-between;gap:20px; }
+.project-library-eyebrow { font-size:10px;letter-spacing:.8px;color:var(--pl-accent); }
+.project-library-header h2 { margin:9px 0 0;font-size:24px;line-height:1.5; }
+.project-library-close { min-width:44px;font-size:24px;line-height:1; }
+.project-library-description { max-width:680px;margin:15px 0 22px;color:var(--pl-muted);font-size:13px;line-height:2; }
+.project-library-toolbar { display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-bottom:22px;border-bottom:1px solid var(--pl-line); }
+.project-library-toolbar .project-library-refresh { margin-inline-start:auto; }
+.project-library-status,.project-library-error { margin-top:16px;padding:12px 15px;border-radius:7px;font-size:12px;line-height:1.9; }
+.project-library-status { background:#30283e;color:#e1d4fa; }
+.project-library-error { background:#432b33;color:#ffd1ca;border:1px solid #805260; }
+.project-library-list { list-style:none;padding:0;margin:20px 0;display:grid;gap:13px; }
+.project-library-item { padding:18px;border:1px solid var(--pl-line);border-radius:10px;background:#141419; }
+.project-library-item.is-current { border-color:#84709f; }
+.project-library-item-title { display:flex;align-items:center;gap:13px;min-width:0; }
+.project-library-item-title>div { min-width:0;flex:1; }
+.project-library-item-title h3 { margin:0;font-size:15px;line-height:1.7;overflow-wrap:anywhere; }
+.project-library-item-title p { display:flex;align-items:center;flex-wrap:wrap;gap:13px;margin:8px 0 0;color:var(--pl-muted);font-size:11px; }
+.project-library-item-icon { flex-shrink:0;display:grid;place-items:center;width:46px;height:46px;background:#332941;border:1px solid #58466f;border-radius:10px;color:var(--pl-accent); }
+.project-library-item-icon svg { width:23px;height:23px; }
+.project-library-badge { padding:5px 10px;border-radius:20px;color:#ddd0f8;background:#3b2e50;font-size:11px;white-space:nowrap; }
+.project-library-item-footer { display:flex;align-items:center;flex-wrap:wrap;gap:14px;justify-content:space-between;border-top:1px solid var(--pl-line);margin-top:17px;padding-top:14px; }
+.project-library-item-footer time { color:var(--pl-muted);font-size:11px;line-height:1.9; }
+.project-library-item-footer>div { display:flex;gap:8px;align-items:center;flex-wrap:wrap; }
+.project-library-item-footer .editor-button { font-size:12px; }
+.project-library-delete { min-width:44px;color:#ffb7b0; }
+.project-library-empty { display:flex;flex-direction:column;align-items:center;padding:42px 20px 20px;text-align:center;color:var(--pl-muted); }
+.project-library-empty>svg { width:34px;height:34px;color:var(--pl-accent); }
+.project-library-empty h3 { color:var(--pl-text);font-size:17px;margin:20px 0 5px; }
+.project-library-empty p { font-size:13px;line-height:2; }
+.project-library-footer { padding-top:4px;color:var(--pl-muted);font-size:11px;line-height:2; }
+.project-library :focus-visible { outline:3px solid var(--pl-accent);outline-offset:3px; }
+.project-library button { cursor:pointer; }
+.project-library button:disabled { cursor:not-allowed;opacity:.45; }
+@media(max-width:800px) { .project-library { width:calc(100vw - 28px);max-height:calc(100dvh - 36px); }.project-library-inner { padding:21px; }.project-library-item-footer { align-items:flex-start;flex-direction:column; }.project-library-item-footer>div { width:100%; }.project-library-toolbar .project-library-refresh { margin-inline-start:0; } }
+@media(prefers-reduced-motion:reduce) { .project-library * { transition:none!important;scroll-behavior:auto!important; } }

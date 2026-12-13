@@ -1,0 +1,17 @@
+.editor-audio-controls { margin-block:20px 6px;padding-block-start:18px;border-block-start:1px solid var(--ed-line);min-width:0; }
+.editor-audio-heading { display:flex;align-items:center;justify-content:space-between;gap:10px;margin-block-end:10px; }
+.editor-audio-heading h3 { margin:0;font-size:12px;line-height:1.8; }
+.editor-audio-heading button { padding:6px 8px;font-size:11px; }
+.editor-audio-controls label { display:block;color:var(--ed-muted);font-size:11px;line-height:1.8; }
+.editor-audio-controls select,.editor-audio-fades input { display:block;width:100%;min-width:0;min-height:44px;margin-block-start:6px;padding:8px;border:1px solid #56505f;border-radius:6px;background:var(--ed-bg);color:var(--ed-text); }
+.editor-audio-fades { display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-block-start:12px; }
+.editor-audio-controls .editor-audio-ducking { display:flex;align-items:center;gap:9px;min-height:44px;margin-block-start:10px;cursor:pointer; }
+.editor-audio-ducking input { width:18px;height:18px;flex-shrink:0;accent-color:var(--ed-accent); }
+.editor-audio-controls p { margin:8px 0 0;color:var(--ed-muted);font-size:11px;line-height:1.9; }
+.editor-audio-controls :is(input,select,button):focus-visible { outline:2px solid var(--ed-accent);outline-offset:3px; }
+.editor-waveform { display:block;width:100%;min-width:0;height:42px;margin-block:8px;color:var(--ed-accent);overflow:hidden; }
+.editor-waveform svg { display:block;width:100%;height:100%; }
+.editor-waveform path { stroke:currentColor;stroke-width:1.2;vector-effect:non-scaling-stroke; }
+.editor-waveform-empty { display:flex;align-items:center;height:auto;min-height:36px;color:var(--ed-muted);font-size:10px;line-height:1.7; }
+.editor-layer .editor-audio-controls { margin-block-start:14px; }
+@media(min-width:1100px) { .editor-layer .editor-audio-controls { display:grid;grid-template-columns:minmax(150px,1fr) minmax(220px,1fr) minmax(180px,1fr);column-gap:16px;align-items:start; }.editor-layer .editor-audio-heading,.editor-layer .editor-audio-controls p { grid-column:1/-1; }.editor-layer .editor-audio-fades { margin-block-start:0; }.editor-layer .editor-audio-ducking { margin-block-start:20px; } }

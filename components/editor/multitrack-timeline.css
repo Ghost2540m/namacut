@@ -1,0 +1,14 @@
+.editor-multitrack { position:relative;border-top:1px solid var(--ed-line);padding-block:10px;color:var(--ed-text); }
+.editor-multitrack-hint,.editor-multitrack-empty { position:sticky;left:0;margin:0 16px 10px;max-width:min(85vw,900px);color:var(--ed-muted);font-size:11px;line-height:1.8; }
+.editor-multitrack-lanes { max-height:420px;overflow-y:auto;overflow-x:hidden; }
+.editor-multitrack-lane { height:79px;position:relative;border-bottom:1px solid var(--ed-line);content-visibility:auto;contain-intrinsic-size:auto 79px; }
+.editor-multitrack-label { display:block;position:sticky;left:8px;top:0;z-index:2;width:fit-content;max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:11px;line-height:24px;color:var(--ed-muted);background:var(--ed-panel);padding-inline:6px; }
+.editor-multitrack-item { position:absolute;top:26px;height:48px;min-width:28px;background:#263e42;border:1px solid #5c9ba4;border-radius:5px;touch-action:none;user-select:none;overflow:hidden; }
+.is-video .editor-multitrack-item { background:#342c4d;border-color:#8c78b1; }.is-caption .editor-multitrack-item { background:#4b3c25;border-color:#bda265; }
+.editor-multitrack-item.is-gesturing { box-shadow:inset 0 0 0 2px #e8dcff;z-index:4; }.editor-multitrack-item.is-outside { opacity:.7; }
+.editor-multitrack-body { display:flex;flex-direction:column;justify-content:center;gap:3px;width:100%;height:100%;padding:3px 22px;border:0;background:transparent;color:var(--ed-text);font:inherit;cursor:grab;touch-action:none;overflow:hidden;text-align:start; }
+.editor-multitrack-body>span { overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:11px;max-width:100%; }.editor-multitrack-body small { white-space:nowrap;font-size:10px;color:var(--ed-muted); }
+.editor-multitrack-handle { position:absolute;top:0;bottom:0;z-index:3;width:18px;min-height:44px;display:grid;place-items:center;border:0;padding:0;background:#10151c66;cursor:ew-resize;touch-action:none; }
+.editor-multitrack-handle.is-in { left:0; }.editor-multitrack-handle.is-out { right:0; }.editor-multitrack-handle>span { display:block;width:2px;height:20px;background:#f2e7fc;pointer-events:none; }
+.editor-multitrack :is(button):focus-visible { outline:2px solid #e8dcff;outline-offset:-3px; }.editor-multitrack button:disabled { cursor:not-allowed; }
+.editor-multitrack-snap { position:absolute;inset-block:0;z-index:6;width:1px;background:#7fe0cc;pointer-events:none; }

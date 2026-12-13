@@ -1,0 +1,21 @@
+.analysis-tools { min-width:0; }
+.analysis-tools h3 { margin:0;font-size:14px;line-height:1.7; }
+.analysis-tools .analysis-choice { display:flex;align-items:center;gap:10px;min-width:0;cursor:pointer; }
+.analysis-tools input[type=checkbox] { width:18px;height:18px;flex:none;accent-color:var(--ed-accent); }
+.analysis-tools textarea { min-height:64px;resize:vertical;padding:10px 12px;border:1px solid #686071;border-radius:6px;background:var(--ed-bg);color:var(--ed-text);font:inherit;font-size:13px;line-height:1.8;width:100%;box-sizing:border-box; }
+.analysis-transcript-list { display:grid;gap:12px;max-height:480px;overflow-y:auto;scroll-padding:12px; }
+.analysis-transcript-cue { padding:14px;border:1px solid var(--ed-line);border-radius:8px;background:var(--ed-bg);display:grid;gap:10px; }
+.analysis-tools .analysis-cue-text { min-width:0; }
+.analysis-actions { display:flex;align-items:center;flex-wrap:wrap;gap:8px; }
+.analysis-range-list,.analysis-beat-list { margin:0;padding:0;list-style:none;display:grid;gap:8px;max-height:340px;overflow-y:auto;scroll-padding:12px; }
+.analysis-range-list li,.analysis-beat-list li { display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:10px;border:1px solid var(--ed-line);border-radius:6px; }
+.analysis-beat-list { grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-block:14px; }
+.analysis-summary { color:var(--ed-muted);font-size:12px; }
+.analysis-manual-grid { margin:0;padding:14px;border:1px solid var(--ed-line);border-radius:8px;min-width:0; }
+.analysis-manual-grid legend { padding-inline:6px;font-size:12px;color:var(--ed-muted); }
+.analysis-beat-draft { min-width:0; }
+.analysis-feedback:has(p),.analysis-feedback:has([role=status]) { padding:14px 24px;border-top:1px solid var(--ed-line);background:var(--ed-panel); }
+.analysis-feedback p { margin:0;font-size:12px;line-height:1.9;color:var(--ed-muted); }
+.analysis-feedback p[role=alert],.analysis-tools p[role=alert] { color:#ffb9be; }
+.analysis-tools textarea:focus-visible,.analysis-tools input:focus-visible,.analysis-tools select:focus-visible { outline:2px solid var(--ed-accent);outline-offset:3px; }
+@media(max-width:800px) { .analysis-feedback:has(p),.analysis-feedback:has([role=status]) { padding-inline:18px; }.analysis-tools .advanced-row>label { flex:1 1 180px; }.analysis-beat-list { grid-template-columns:1fr; } }
